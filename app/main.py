@@ -27,7 +27,7 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["https://study-assistant-beta.vercel.app/"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -98,3 +98,4 @@ def chat(req: ChatRequest):
         return {
             "reply": "⚠️ AI temporarily unavailable. Please retry in a moment."
         }
+
